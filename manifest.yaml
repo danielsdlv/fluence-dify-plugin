@@ -31,4 +31,5 @@ repo: https://github.com/danielsdlv/fluence-dify-plugin
 contact: daniel@fluence.ai
 privacy: PRIVACY.md
 verified: false
-tags: []
+tags:
+  - other
